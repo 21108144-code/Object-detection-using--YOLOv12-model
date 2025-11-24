@@ -29,13 +29,6 @@ A modular, real-time computer vision system integrating state-of-the-art object 
 -   **Hardware Acceleration**: Automatic CUDA (GPU) detection and FP16 (half-precision) inference support for optimized performance.
 -   **Modular Design**: Clean separation of concerns (`detector`, `tracker`, `inference`, `utils`) for maintainability.
 
-## How Gemini 3 Pro Was Used
-Gemini 3 Pro acted as the lead AI Engineer to:
--   Architect the entire folder structure and module organization.
--   Write 100% of the source code, including the custom SORT tracker implementation.
--   Debug runtime errors (e.g., `numpy` compatibility, `opencv` GUI issues).
--   Implement the auto-fallback logic for model weights.
--   Generate comprehensive documentation and unit tests.
 
 ## Project Structure
 ```text
